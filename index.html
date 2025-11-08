@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Giovanni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <h1 class="logo"><img src="img/GS (1).png" alt=""></h1>
+
+    <ul class="nav-links">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#sobre">Sobre Mim</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <a href="#contato" class="btn-contato">Contato</a>
+      <button id="modo-toggle" class="modo-toggle">🌙</button>
+    </div>
+  </nav>
+</header>
+
+
+
+  <!-- INÍCIO -->
+  <section id="inicio" class="inicio">
+    <div class="inicio-conteudo">
+      <div class="foto">
+        <img src="img/IMG-20250907-WA0006.jpg" alt="Foto" />
+      </div>
+
+      <div class="intro-text">
+        <h2>Olá, eu sou <span>Giovanni Stoianoff</span></h2>
+        <p>Estudande do colegio Cotemig</p>
+        <a href="#projetos" class="btn">Ver Projetos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos" class="projetos">
+  <h2>Meus Projetos</h2>
+  <div class="grid-projetos">
+    <a href="https://github.com/Gios01">
+      <div class="card">
+        <img src="img/github (1).png" alt="">
+      </div>
+    </a>
+     <a href="https://gios01.github.io/stoian/">
+    <div class="card">
+      <h3>Stoian</h3>
+      <p>Um site HTML, CSS e JS criado como ecomerce de compra e venda de carros de luxo.</p>
+    </div>
+    </a>
+     <a href="https://gios01.github.io/4-Fourcode/">
+    <div class="card">
+      <h3>4-Fourcode</h3>
+      <p>Um site HTML, CSS e JS criado como site de ecomerce de peças.</p>
+    </div>
+    </a>
+     <a href="https://gios01.github.io/site-3/">
+    <div class="card">
+      <h3>Site-3</h3>
+      <p>Um site HTML, CSS e JS feito a base de um site pronto.</p>
+    </div>
+    </a>
+     <a href="https://gios01.github.io/simulado/">
+    <div class="card">
+      <h3>Simulado</h3>
+      <p>Um site HTML, CSS e JS criado para uma prova.</p>
+    </div>
+    </a>
+     <a href="">
+    <div class="card">
+      <h3>Em desenvolvimento</h3>
+      <p>Aguarde para mais...</p>
+    </div>
+    </a>
+  </div>
+</section>
+
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="habilidades">
+  <h2>Minhas Habilidades</h2>
+  <div class="skills">
+    <div class="skill">
+      <div class="skill-info">
+        <div class="icon">
+          <img src="img/html 1.png" alt="HTML" />
+        </div>
+        <span>HTML</span>
+      </div>
+      <div class="barra"><div class="nivel" style="width: 90%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-info">
+        <div class="icon">
+          <img src="img/css-3 1.png" alt="CSS" />
+        </div>
+        <span>CSS</span>
+      </div>
+      <div class="barra"><div class="nivel" style="width: 85%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-info">
+        <div class="icon">
+          <img src="img/script-java 1.png" alt="JavaScript" />
+        </div>
+        <span>JavaScript</span>
+      </div>
+      <div class="barra"><div class="nivel" style="width: 70%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-info">
+        <div class="icon">
+          <img src="img/logotipo-c- (1) 1.png" alt="C#" />
+        </div>
+        <span>C#</span>
+      </div>
+      <div class="barra"><div class="nivel" style="width: 70%"></div></div>
+    </div>
+  
+    <div class="skill">
+      <div class="skill-info">
+        <div class="icon">
+          <img src="img/mysql 1.png" alt="MySql" />
+        </div>
+        <span>MySql</span>
+      </div>
+      <div class="barra"><div class="nivel" style="width: 90%"></div></div>
+    </div>
+</section>
+
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>
+      Olá, sou o Giovanni, tenho 17 anos e estou cursando o encino tecnico no colegio Cotemig, onde atualmente estou cursando o 2° ano do ensino medio, onde estou desenvolvendo conhecimentos de HTML, CSS, JavaScript, MySQL, C#, como paixão por tecnologia da informação eu estou sempre procurando melhorar meus conhecimentos e aperfeiçoando o que eu já sei para se tornar um possivel proficional de TI
+   
+    </p>
+  </section>
+
+  <!-- CONTATO -->
+<section id="contato" class="contato">
+  <h2>Entre em Contato</h2>
+  <p>Tem um projeto, ideia ou apenas quer conversar? Envie uma mensagem!</p>
+
+  <form class="form-contato" action="#" method="post">
+    <div class="campo">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+    </div>
+
+    <div class="campo">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+    </div>
+
+    <div class="campo">
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+    </div>
+
+    <p>Email: Giovannisguimaraes@gmail.com</p> 
+    <p>Telefone: (31) 99850-7509 </p>
+
+    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+    <div class="redessociais">
+      <a href="https://www.instagram.com/gios_guimaraes/?utm_source=ig_web_button_share_sheet" class="btn-redessociais"><img src="img/instagram 1.png" alt=""></a>
+      <a href="https://www.linkedin.com/in/giovanni-undefined-285a40384/" class="btn-redessociais"><img src="img/linkedin 1.png" alt=""></a>
+      <a href="https://github.com/Gios01" class="btn-redessociais"><img src="img/github-sign 1.png" alt=""></a>
+    </div>
+  </form>
+
+</section>
+
+
+  <footer>
+    <p>© 2025 Giovanni Stoian. Todos os direitos reservados.</p>
+  </footer>
